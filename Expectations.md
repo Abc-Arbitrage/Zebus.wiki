@@ -5,3 +5,5 @@ We don't have a written coding convention but we like things to be coherent, so 
 
 ## Testing
 We expect all features to be thoroughly tested, with explicit unit tests. We usually name our tests in plain English as explicitly as possible, regardless of the length of the method (`public void should_not_handle_replayed_message_with_unknown_replay_id()` is totally acceptable).
+
+We try to apply the "Arrange Act Assert" patter, but we don't necessarily write the `// Arrange`, `// Act `, `// Assert`comments, separating the code is enough.
