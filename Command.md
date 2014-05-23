@@ -1,0 +1,3 @@
+A command is sent to a peer asking for an action to be performed. The naming convention here is to use an action verb suffixed by Command (ex: `SaveMyBusinessObjectCommand`).
+
+A command can be sent using the `Task<CommandResult> Send(ICommand message)` method, and only one peer can be listening to a given command (if multiple peers listen to the same command, `Send` will throw). In order to handle more complex scenarios where a command could be handled by different peers depending on its content, it is possible to use the [[Routing]] features of the Bus.
