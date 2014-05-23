@@ -1,0 +1,1 @@
+We try to follow the [CQRS](http://martinfowler.com/bliki/CQRS.html) principles in our system architecture, so we can only communicate 
