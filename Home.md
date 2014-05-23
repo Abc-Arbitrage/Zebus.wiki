@@ -1,6 +1,7 @@
 ## Documentation
 
 [[Documentation]]
+
 ## Contributing
 
 [[How to contribute]]
