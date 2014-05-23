@@ -1,3 +1,3 @@
 ## Documentation
-[Peer]
+[[Peer]]
 Welcome to the Zebus wiki!
