@@ -4,5 +4,6 @@
   - [[Messaging]]
     - [[Event]]
     - [[Command]]
+  - [[Routing]]
 1. [[Directory]]
 1. [[Persistence]]
