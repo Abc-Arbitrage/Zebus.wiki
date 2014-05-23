@@ -1,0 +1,9 @@
+The Directory is the service in charge of knowing who is connected to the bus and what they are listening to. Along with the Environment, the Directory endpoint is the only information needed by a Peer to connect to the Bus.
+
+## Fault tolerance
+Zebus is built to be robust, and having a SPOF as an entry point to the Bus would not be acceptable. This is why we built the Directory as a service that could be redundant. In order to achieve this goal, the Peers can be provided with a list of Directories so they can round-robin on all the directories. The synchronization of the directory state between the different directories is handled in the data storage layer.
+
+We provide a simple "In memory" implementation in the first release, which doesn't allow Directories to be replicated. The implementation we use in production uses Cassandra as a backend to 
+
+## Environment
+Dev/Prod stuff
