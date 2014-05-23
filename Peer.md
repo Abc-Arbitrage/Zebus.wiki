@@ -1,1 +1,1 @@
-A peer is a program connected to the bus.
+We call a peer any program that is connected to the bus, a peer is identified by a unique identifier called a PeerId that looks like this: `MyAmazingPeer.0` (we use this convention to identify different instances of the same service).
