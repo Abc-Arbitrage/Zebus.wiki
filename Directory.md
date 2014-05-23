@@ -2,10 +2,10 @@ The Directory is the service in charge of knowing who is connected to the bus an
 
 When starting up, a Peer connects to the Directory and provides its PeerId and its Environment, it will then receive the current state of the bus in order to have a local cache. Any later change to the Bus (Peer started, Peer stopped, etc.) will be sent to all the peers so they can update their local versions of the Directory.
 
+## Environment
+Since Zebus is a peer to peer bus, any peer can connect to any other peer to send a message.
+
 ## Fault tolerance
 Zebus is built to be robust, and having a SPOF as an entry point to the Bus would not be acceptable. This is why we built the Directory as a service that could be redundant. In order to achieve this goal, the Peers can be provided with a list of Directories so they can round-robin on all of them. The synchronization of the directory state between the different directories is handled in the data storage layer.
 
 We provide a naive "In memory" implementation in the first release, which doesn't allow Directories to be replicated or restarted. The implementation we use in production uses Cassandra as a backend to delegate the synchronization and distribution to Cassandra. It will be released later, along with other implementations.
-
-## Environment
-Dev/Prod stuff
