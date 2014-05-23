@@ -20,3 +20,6 @@
 - [clrZmq] (https://github.com/zeromq/clrzmq) LGPL v3
 - [libZmq] (https://github.com/zeromq/libzmq) LGPL v3
 - [Json.NET] (http://json.net) MIT
+- [Compare.NET] (http://comparenetobjects.codeplex.com/) Ms-PL
+- [AutoFixture] (https://autofixture.codeplex.com/) Ms-PL
+- [NUnit] (http://www.nunit.org/) zlib/libpng
