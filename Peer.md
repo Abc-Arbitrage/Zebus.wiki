@@ -1,0 +1,1 @@
+A peer is a program connected to the bus.
