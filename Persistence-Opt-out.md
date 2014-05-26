@@ -3,7 +3,7 @@ The Persistence system allows for a safer way of sending messages, but it comes 
 So when a user needs the extra performance and can afford to lose a message (which only happens in rare occasions, since we rely on TCP), it is possible to disable the Persistence system.
 
 ## Message level
-By decorating a message class with the `Transient` attribute, it is possible to disable the Persistence mechanism for a specific message. This way a copy of the message won't be sent to the **Persistence Service** on send, and the receiving service won't acknowledge its process.
+By decorating a message class with the `Transient` attribute, it is possible to disable the Persistence mechanism for a specific message. This way a copy of the message won't be sent to the **Persistence Service** when it is sent, and the receiving service won't acknowledge its process.
 
 ## Peer level
 When starting its Bus, a Peer can set the `IsPersistent` property in the Bus configuration (off by default if using the BusFactory). If the property is set to `false`, the messages sent to this Peer won't be sent to the Persistence.
