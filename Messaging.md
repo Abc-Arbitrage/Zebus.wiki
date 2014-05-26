@@ -1,3 +1,3 @@
-We try to follow the [CQRS](http://martinfowler.com/bliki/CQRS.html) principles in our system architecture, so we can only communicate using [[Commands|Commands]] and [[Events|Event]]. Constraining the exchanges in this way ensures that  the bus is used to ask a peer to perform an action or inform other peers that something happened.
+We try to follow the [CQRS](http://martinfowler.com/bliki/CQRS.html) principles in our system architecture, so we can only communicate using [[Commands|Command]] and [[Events|Event]]. Constraining the exchanges in this way ensures that  the bus is used to ask a peer to perform an action or inform other peers that something happened.
 
 This means that we don't intend our Bus to be used to make RPC calls (like reading from a database, etc.), since data retrieval actions can be done directly by retrieving a proper view model.
