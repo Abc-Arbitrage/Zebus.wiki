@@ -21,7 +21,7 @@ Upon restart, the Peer will connect to the Persistence and ask for the messages 
 ![persistence_restart_replay_phase](./content/persistence_restart_2.png)
 
 ### Safety phase
-Once the Replay is over, a service should be able to switch to its normal way of functioning right away. But since some network links could be slower than others, a Peer *A* sending a message to the starting Peer *B* could send the message to the Persistence instead of Peer *B* because it is not aware that is is up. If in the meantime Peer *B* switched to Normal mode, the message won't be received.
+Once the Replay is over, a service should be able to switch to its normal way of functioning right away. But since some network links could be slower than others, a Peer *A* sending a message to the starting Peer *B* could send the message to the Persistence instead of Peer *B* because it is not aware that *B* is up. If in the meantime Peer *B* switched to Normal mode, the message won't be received.
 
 This is why we have a temporary phase during which we process messages normally **AND** through the Persistence, after deduplicating them on reception.
 
