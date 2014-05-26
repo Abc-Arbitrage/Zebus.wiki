@@ -18,7 +18,7 @@ public void should_send_an_event_after_processing()
 ```
 
 And if you publish the wrong event in your message handler, your test output will look like this:
-```JSON
+```
 Missing: StuffDone {
   Id: 3
 } 
