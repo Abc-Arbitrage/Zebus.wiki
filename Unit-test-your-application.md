@@ -17,7 +17,7 @@ public void should_send_an_event_after_the_stuff_is_done()
 }
 ```
 
-And if you publish the wrong event in your message handler, your test output will look like this:
+And if you publish something wrong in your message handler, your test output will look like this:
 ```c
 Missing: StuffDone {
   Id: 3
