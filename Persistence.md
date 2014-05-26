@@ -5,6 +5,8 @@ During normal operations, a peer transmits a message to a destination peer direc
 
 ![persistence_normal_behavior_first_step](./content/persistence_normal_behavior_1.png)
 
+<img src="./content/persistence_normal_behavior_1.png" style="display: block; margin-left: auto; margin-right: auto" />
+
 When a message is processed by the destination peer, it sends a message to the **Persistence Service** to acknowledge the fact that it was processed.
 
 ![persistence_normal_behavior_first_step](./content/persistence_normal_behavior_2.png)
