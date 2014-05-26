@@ -1,4 +1,4 @@
-Along with the core Zebus assembly, we provide a library called "Zebus.Testing" that contains a toolkit for Testing.
+Along with the core Zebus assembly, we provide a library called "Abc.Zebus.Testing" that contains a toolkit for Testing.
 
 It ranges from object comparison utilities to classes specific to Zebus testing.
 
