@@ -12,3 +12,13 @@ When a message is processed by the destination peer, it sends a message to the *
 This means that if a message is not processed, for example when a peer is down, it will be stored in the persistence for the time being.
 
 ## Service restart
+![persistence_restart_replay_phase](./content/persistence_restart_1.png)
+
+### Replay phase
+![persistence_restart_replay_phase](./content/persistence_restart_2.png)
+
+### Safety phase
+![persistence_restart_replay_phase](./content/persistence_restart_3.png)
+
+### Normal phase
+![persistence_restart_replay_phase](./content/persistence_restart_4.png)
