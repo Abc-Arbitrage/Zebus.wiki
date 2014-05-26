@@ -16,3 +16,13 @@ public void should_send_an_event_after_processing()
     _bus.ExpectExactly(new StuffDone { Id = 3 });
 }
 ```
+
+And if you publish the wrong event in your message handler, your test output will look like this:
+```json
+Missing: StuffDone {
+  Id: 3
+} 
+Not Expected: StuffDone {
+  Id: 7
+} 
+```
