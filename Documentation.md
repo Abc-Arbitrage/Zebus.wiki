@@ -7,6 +7,7 @@
   - [[Routing]]
 1. [[Directory]]
 1. [[Persistence]]
+  - [[Persistence Opt-out]]
 
 ## Use cases
 1. [[Scoping your services]]
