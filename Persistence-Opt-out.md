@@ -1,6 +1,6 @@
 The Persistence system allows for a safer way of sending messages, but it comes at a cost, it impacts performance. While it will still be possible to send tens of thousands of messages per seconds, persistent messages imply sending twice as much messages on the network, which is not free.
 
-So when a user needs the extra performance and can afford to lose a message (which only happens in very rare occasions, since we rely on TCP), it is possible to disable the Persistence system.
+So when a user needs the extra performance and can afford to lose a message (which only happens in rare occasions, since we rely on TCP), it is possible to disable the Persistence system.
 
 ## Message level
 By decorating a message class with the `Transient` attribute, it is possible to disable the Persistence mechanism for a specific message. This way a copy of the message won't be sent to the **Persistence Service** on send, and the receiving service won't acknowledge its process.
