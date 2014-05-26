@@ -8,3 +8,6 @@ By decorating a message class with the `Transient` attribute, it is possible to 
 ## Peer level
 When starting its Bus, a Peer can set the `IsPersistent` property in the Bus configuration (off by default if using the BusFactory). If the property is set to `false`, the messages sent to this Peer won't be sent to the Persistence.
 
+## Summary
+In order for a Message to benefit from the Persistence feature, it needs not to be decorated as `Transient` **AND** the receiving Peer needs to be Persistent.
+
