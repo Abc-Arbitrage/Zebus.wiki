@@ -17,6 +17,7 @@ When a Peer restarts, it needs to process the messages that were sent to it duri
 
 ### Replay phase
 Upon restart, the Peer will connect to the Persistence and send ask for the messages sent to its [[PeerId]] during its downtime. The Persistence will then send all the missed messages to the starting Peer.
+
 ![persistence_restart_replay_phase](./content/persistence_restart_2.png)
 
 ### Safety phase
