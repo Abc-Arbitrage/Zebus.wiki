@@ -7,7 +7,7 @@ Just create an instance of your handler in the Setup, and inject it with a `Test
 
 You will then be able to write simple test methods of this kind:
 ```csharp
-public void should_send_an_event_after_processing()
+public void should_send_an_event_after_the_stuff_is_done()
 {
     var command = new DoStuffCommand { Id = 3 };
 
