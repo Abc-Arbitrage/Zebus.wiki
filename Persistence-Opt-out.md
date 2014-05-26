@@ -11,3 +11,7 @@ When starting its Bus, a Peer can set the `IsPersistent` property in the Bus con
 ## Summary
 In order for a Message to benefit from the Persistence feature, it must not be decorated as `Transient` **AND** the receiving Peer needs to be Persistent.
 
+|                                     | Message marked as *persistent* | Message marked as *transient* |
+| ----------------------------------- | :----------------------------: | :----------------------------:|
+| **Service marked as *persistent***  | :heavy_check_mark: persisted   | :heavy_multiplication_x: not persisted        |
+| **Service marked as *transient***   | :heavy_multiplication_x: not persisted | :heavy_multiplication_x: not persisted         |
