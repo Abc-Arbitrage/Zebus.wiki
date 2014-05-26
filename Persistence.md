@@ -6,4 +6,4 @@ Step 1
 
 Step 2
 
-![persistence_normal_behavior_first_step](./content/persistence_normal_behavior_1.png)
+![persistence_normal_behavior_first_step](./content/persistence_normal_behavior_2.png)
