@@ -1,0 +1,18 @@
+Along with the core Zebus assembly, we provide a library called "Zebus.Testing" that contains a toolkit for Testing.
+
+It ranges from object comparison utilities to classes specific to Zebus testing.
+
+## Testing a Handler
+Just create an instance of your handler in the Setup, and inject it with a `TestBus` (if used) along with your own dependencies.
+
+You will then be able to write simple test methods of this kind:
+```csharp
+public void should_send_an_event_after_processing()
+{
+    var command = new DoStuffCommand { Id = 3 };
+
+    _handler.Handle(command);
+
+    _bus.
+}
+```
