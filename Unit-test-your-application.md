@@ -13,6 +13,6 @@ public void should_send_an_event_after_processing()
 
     _handler.Handle(command);
 
-    _bus.
+    _bus.ExpectExactly(new StuffDone { Id = 3 });
 }
 ```
