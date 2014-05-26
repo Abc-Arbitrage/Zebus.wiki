@@ -2,7 +2,7 @@
 [[Documentation]]
 
 ## Contributing
-[[How to contribute]]
+[[Git workflow]]
 
 [[Expectations]]
 
