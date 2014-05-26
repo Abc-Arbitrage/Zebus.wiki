@@ -10,4 +10,4 @@ This means that the environment configured at the start up of a service is sent 
 ## Fault tolerance
 Zebus is built to be robust, and having a SPOF as an entry point to the Bus would not be acceptable. This is why we built the Directory as a service that could be redundant. In order to achieve this goal, the Peers can be provided with a list of Directories so they can round-robin on all of them. The synchronization of the directory state between the different directories is handled in the data storage layer.
 
-We provide a naive "In memory" implementation in the first release, which doesn't allow Directories to be replicated or restarted. The implementation we use in production uses Cassandra as a backend to delegate the synchronization and distribution to Cassandra. It will be released later, along with other implementations.
+We provide a naive "In memory" implementation in the first release, which doesn't allow Directories to be replicated or restarted. The implementation we use in production uses Cassandra as a backend to delegate the synchronization and distribution. It will be released later, along with other implementations.
