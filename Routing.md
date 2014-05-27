@@ -61,6 +61,6 @@ bus.Subscribe(Subscription.Any<DatabaseNodeFailureDetected>());
 
 Dynamic subscriptions are evaluated on the sender side, which means only necessary messages will be sent over the network.
 
-The matching process can hurt the sender performance when there are too many dynamic subscriptions for the same message type. Because routing keys tokens are evaluated in order, you should opt for "Value.*" style subscription instead of "*.Value" when performance is an issue.
+The matching process can hurt the sender performance when there are too many dynamic subscriptions for the same message type. Because routing keys tokens are evaluated in order, you should opt for "Value.\*" style subscription instead of "\*.Value" when performance is an issue.
 
 
