@@ -11,7 +11,7 @@ Subscriptions are globally activated for the current peer. You cannot configure 
 
 ### Message declaration
 
-The message type must be declared with `[Routable]` and the members that are part of the routing key must be identified with `[RoutingPosition]`.
+The message type must be declared as `[Routable]` and the members that are part of the routing key must be identified with `[RoutingPosition]`.
 
 ```csharp
 [ProtoContract, Routable]
