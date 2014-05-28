@@ -59,4 +59,4 @@ class Program
 You need a [[Directory]] to hold the state of your Bus, an easy way to achieve that is to install the `Zebus.Directory.Standalone` package and start-up the Directory (the instructions will be displayed after installing the package).
 
 ## Conclusion
-Now you just have to run your applications 
+Now you just have to run your applications and they will register to the Directory and send Messages to each other.
