@@ -5,7 +5,7 @@ First create two applications, along with their test projects, and add one Class
 
 Then add a reference to the `Zebus` package in your projects and a reference to `Protobuf-net` in your Messages projects.
 
-<image here>
+![quick_start_solution_overview](./content/quick_start_1.png)
 
 ## Bus setup
 Just create a `BusFactory` and configure it, then start the Bus and you're ready to go.
