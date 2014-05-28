@@ -21,11 +21,11 @@ namespace LondonApplication
     {
         static void Main()
         {
-            var busFactory = new BusFactory().WithConfiguration("tcp://localhost:129", "Demo")
+            var factory = new BusFactory().WithConfiguration("tcp://localhost:129", "Demo")
                                              .WithPeerId("London.0")
                                              .WithScan();
 
-            using (var bus = busFactory.CreateAndStartBus())
+            using (var bus = factory.CreateAndStartBus())
             {
                 Console.WriteLine("Press a key to send a BakeBreadCommand");
                 Console.ReadKey();
@@ -37,6 +37,7 @@ namespace LondonApplication
         }
     }
 }
+
 ```
 Main method of the second app:
 ## Directory setup
