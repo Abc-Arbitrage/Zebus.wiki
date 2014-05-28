@@ -16,8 +16,8 @@ class Program
     static void Main()
     {
         var factory = new BusFactory().WithConfiguration("tcp://localhost:129", "Demo")
-                                        .WithPeerId("London.0")
-                                        .WithScan();
+                                      .WithPeerId("London.0")
+                                      .WithScan();
 
         using (var bus = factory.CreateAndStartBus())
         {
