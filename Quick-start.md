@@ -31,7 +31,28 @@ class Program
     }
 }
 ```
-Main method of the second app:
+Main method of my "Paris" app:
+```csharp
+class Program
+{
+    static void Main()
+    {
+        var factory = new BusFactory().WithConfiguration("tcp://localhost:129", "Demo")
+                                      .WithPeerId("Paris.0")
+                                      .WithScan();
+
+        using (var bus = factory.CreateAndStartBus())
+        {
+            Console.WriteLine("Press a key to send a MakeTeaCommand");
+            Console.ReadKey();
+            bus.Send(new MakeTeaCommand { OrderNumber = 123 });
+
+            Console.WriteLine("Press a key to exit");
+            Console.ReadKey();
+        }
+    }
+}
+```
 ## Directory setup
 You need a [[Directory]] to hold the state of your Bus, an easy way to achieve that is to install the `Zebus.Directory.Standalone` package and start-up the Directory (the instructions will be displayed after installing the package).
 
