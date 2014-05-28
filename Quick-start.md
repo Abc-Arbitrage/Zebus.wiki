@@ -55,6 +55,19 @@ class Program
     }
 }
 ```
+
+## Creating the Messages
+Just create the desired messages in the "Messages" assemblies, make them Protobuf serializable and inherit either IEvent or ICommand.
+
+Here's one of the commands of the example project:
+```csharp
+[ProtoContract]
+public class MakeTeaCommand : ICommand
+{
+    [ProtoMember(1, IsRequired = true)]
+    public int OrderNumber { get; set; }
+}
+```
 ## Directory setup
 You need a [[Directory]] to hold the state of your Bus, an easy way to achieve that is to install the `Zebus.Directory.Standalone` package and start-up the Directory (the instructions will be displayed after installing the package).
 
