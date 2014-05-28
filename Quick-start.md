@@ -45,29 +45,6 @@ public class MakeTeaCommandHandler : IMessageHandler<MakeTeaCommand>
 ## Bus setup
 Just create a `BusFactory` and configure it, then start the Bus and you're ready to go.
 
-Main method of my "London" app:
-```csharp
-class Program
-{
-    static void Main()
-    {
-        var factory = new BusFactory().WithConfiguration("tcp://localhost:129", "Demo")
-                                      .WithPeerId("London.0")
-                                      .WithScan();
-
-        using (var bus = factory.CreateAndStartBus())
-        {
-            Console.WriteLine("Press a key to send a BakeBreadCommand");
-            Console.ReadKey();
-            bus.Send(new BakeBreadCommand { OrderNumber = 456 });
-
-            Console.WriteLine("Press a key to exit");
-            Console.ReadKey();
-        }
-    }
-}
-```
-
 Main method of my "Paris" app:
 ```csharp
 class Program
