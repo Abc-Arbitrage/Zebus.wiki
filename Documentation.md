@@ -1,4 +1,5 @@
 ## Getting started
+1. [[Quick start]]
 1. [[Key concepts]]
   - [[Peer]]
   - [[Messaging]]
