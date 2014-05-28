@@ -7,3 +7,7 @@ Then add a reference to the `Zebus` package in your projects and a reference to 
 
 <image here>
 
+## Bus setup
+
+## Directory setup
+You need a [[Directory]] to hold the state of your Bus, an easy way to achieve that is to install the `Zebus.Directory.Standalone` package and start-up the Directory (the instructions will be displayed after installing the package).
