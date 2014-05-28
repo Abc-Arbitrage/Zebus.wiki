@@ -8,6 +8,39 @@ Then add a reference to the `Zebus` package in your projects and a reference to 
 <image here>
 
 ## Bus setup
+Just create a `BusFactory` and configure it, then start the Bus and you're ready to go.
+Main method of the first app:
+```csharp
+using Abc.Zebus.Core;
+using ParisApplication.Messages;
+using System;
 
+namespace LondonApplication
+{
+    class Program
+    {
+        static void Main()
+        {
+            var busFactory = new BusFactory().WithConfiguration("tcp://localhost:129", "Demo")
+                                             .WithPeerId("London.0")
+                                             .WithScan();
+
+            using (var bus = busFactory.CreateAndStartBus())
+            {
+                Console.WriteLine("Press a key to send a BakeBreadCommand");
+                Console.ReadKey();
+                bus.Send(new BakeBreadCommand { OrderNumber = 456 });
+
+                Console.WriteLine("Press a key to exit");
+                Console.ReadKey();
+            }
+        }
+    }
+}
+```
+Main method of the second app:
 ## Directory setup
 You need a [[Directory]] to hold the state of your Bus, an easy way to achieve that is to install the `Zebus.Directory.Standalone` package and start-up the Directory (the instructions will be displayed after installing the package).
+
+## Conclusion
+Now you just have to run your applications 
