@@ -64,7 +64,7 @@ Here's one of the commands of the example project:
 [ProtoContract]
 public class MakeTeaCommand : ICommand
 {
-    [ProtoMember(1, IsRequired = true)]
+    [ProtoMember(1)]
     public int OrderNumber { get; set; }
 }
 ```
