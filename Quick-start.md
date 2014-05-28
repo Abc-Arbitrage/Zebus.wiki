@@ -7,6 +7,41 @@ Then add a reference to the `Zebus` package in your projects and a reference to 
 
 ![quick_start_solution_overview](./content/quick_start_1.png)
 
+## Creating the Messages
+Just create the desired messages in the "Messages" assemblies, make them Protobuf serializable and inherit either IEvent or ICommand.
+
+Here's one of the Commands of the example project:
+```csharp
+[ProtoContract]
+public class MakeTeaCommand : ICommand
+{
+    [ProtoMember(1)]
+    public int OrderNumber { get; set; }
+}
+```
+
+## Creating the Handlers
+Create a Handler for each of your Messages, and make them inherit IMessageHandler<T>.
+
+Here's one of the Handlers of the example project:
+```csharp
+public class MakeTeaCommandHandler : IMessageHandler<MakeTeaCommand>
+{
+    private readonly IBus _bus;
+
+    public MakeTeaCommandHandler(IBus bus)
+    {
+        _bus = bus;
+    }
+
+    public void Handle(MakeTeaCommand message)
+    {
+        Console.WriteLine("Making tea for order number: " + message.OrderNumber);
+        _bus.Publish(new TeaCupIsReady { OrderNumber = message.OrderNumber });
+    }
+}
+```
+
 ## Bus setup
 Just create a `BusFactory` and configure it, then start the Bus and you're ready to go.
 
@@ -56,40 +91,6 @@ class Program
 }
 ```
 
-## Creating the Messages
-Just create the desired messages in the "Messages" assemblies, make them Protobuf serializable and inherit either IEvent or ICommand.
-
-Here's one of the Commands of the example project:
-```csharp
-[ProtoContract]
-public class MakeTeaCommand : ICommand
-{
-    [ProtoMember(1)]
-    public int OrderNumber { get; set; }
-}
-```
-
-## Creating the Handlers
-Create a Handler for each of your Messages, and make them inherit IMessageHandler<T>.
-
-Here's one of the Handlers of the example project:
-```csharp
-public class MakeTeaCommandHandler : IMessageHandler<MakeTeaCommand>
-{
-    private readonly IBus _bus;
-
-    public MakeTeaCommandHandler(IBus bus)
-    {
-        _bus = bus;
-    }
-
-    public void Handle(MakeTeaCommand message)
-    {
-        Console.WriteLine("Making tea for order number: " + message.OrderNumber);
-        _bus.Publish(new TeaCupIsReady { OrderNumber = message.OrderNumber });
-    }
-}
-```
 ## Directory setup
 You need a [[Directory]] to hold the state of your Bus, an easy way to achieve that is to install the `Zebus.Directory.Standalone` package and start-up the Directory (the instructions will be displayed after installing the package).
 
