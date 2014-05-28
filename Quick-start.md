@@ -9,6 +9,7 @@ Then add a reference to the `Zebus` package in your projects and a reference to 
 
 ## Bus setup
 Just create a `BusFactory` and configure it, then start the Bus and you're ready to go.
+
 Main method of my "London" app:
 ```csharp
 class Program
@@ -31,6 +32,7 @@ class Program
     }
 }
 ```
+
 Main method of my "Paris" app:
 ```csharp
 class Program
