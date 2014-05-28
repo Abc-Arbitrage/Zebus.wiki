@@ -1,4 +1,5 @@
 ## Getting started
+1. [[Quick start]]
 1. [[Key concepts]]
   - [[Peer]]
   - [[Messaging]]
@@ -10,5 +11,4 @@
   - [[Opt-out|Persistence Opt-out]]
 
 ## Use cases
-1. [[Scoping your services]]
 1. [[Unit test your application]]
