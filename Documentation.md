@@ -11,5 +11,4 @@
   - [[Opt-out|Persistence Opt-out]]
 
 ## Use cases
-1. [[Scoping your services]]
 1. [[Unit test your application]]
