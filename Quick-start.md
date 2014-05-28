@@ -9,21 +9,15 @@ Then add a reference to the `Zebus` package in your projects and a reference to 
 
 ## Bus setup
 Just create a `BusFactory` and configure it, then start the Bus and you're ready to go.
-Main method of the first app:
+Main method of my "London" app:
 ```csharp
-using Abc.Zebus.Core;
-using ParisApplication.Messages;
-using System;
-
-namespace LondonApplication
-{
     class Program
     {
         static void Main()
         {
             var factory = new BusFactory().WithConfiguration("tcp://localhost:129", "Demo")
-                                             .WithPeerId("London.0")
-                                             .WithScan();
+                                          .WithPeerId("London.0")
+                                          .WithScan();
 
             using (var bus = factory.CreateAndStartBus())
             {
@@ -36,8 +30,6 @@ namespace LondonApplication
             }
         }
     }
-}
-
 ```
 Main method of the second app:
 ## Directory setup
