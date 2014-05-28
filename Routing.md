@@ -1,4 +1,4 @@
-By default, message handlers will handle all the messages of a given type. But the messages of types declared as `Routable` will only be handled if they match specific dynamic subscriptions.
+By default, message handlers will handle all the messages of a given type. But the messages decorated with the attribute `Routable` will only be handled if they match specific dynamic subscriptions.
 
 ### Subscriptions
 
