@@ -18,7 +18,7 @@ The message type must be declared as `[Routable]` and the members that are part 
 public class DatabaseNodeFailureDetected : IEvent
 {
     [ProtoMember(1), RoutingPosition(1)]
-    public string DatacenterId;
+    public string DatacenterName;
 
     [ProtoMember(2), RoutingPosition(2)]
     public string DatabaseNodeId;
