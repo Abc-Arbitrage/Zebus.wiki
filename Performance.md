@@ -8,4 +8,4 @@ The following chart shows the evolution of the average reception speed as the nu
 ![Distributed performance tests results](./content/distributed_performance.png)
 
 ##Routing performance
-Zebus offers [[Routing]] capabilities, that allow a Peer to only transfer the required messages to a given Peer.  This impacted message throughput in 1.0 and was rewritten in [1.1](https://github.com/Abc-Arbitrage/Zebus/releases/tag/v1.1.0), it now supports tens of thousands of Routing rules without impacting performance.
+Zebus offers [[Routing]] capabilities that allow a Peer to only transfer the required messages to another Peer.  This impacted message throughput in 1.0 and was rewritten in [1.1](https://github.com/Abc-Arbitrage/Zebus/releases/tag/v1.1.0), it now supports tens of thousands of Routing rules without impacting performance.
