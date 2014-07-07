@@ -16,4 +16,4 @@ Two storage layers are provided out of the box:
 We provide a naive "In memory" implementation since first release. It doesn't allow Directories to be replicated or restarted and **should only be used for test purposes**.
 
 #### Cassandra storage
-The implementation we use in production uses Cassandra as a backend to delegate the synchronization and distribution of the Directory, it was released in the 1.1. Using this implementation allows the Directory to be distributed to prevent it from being a Single Point of Failure.
+The implementation we use in production uses Cassandra as a backend to handle the synchronization and distribution of the Directory, it was released in the 1.1. Using this implementation allows the Directory to be distributed to prevent it from being a Single Point of Failure.
