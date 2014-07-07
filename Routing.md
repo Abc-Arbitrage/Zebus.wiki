@@ -1,6 +1,6 @@
 By default, message handlers will handle all the messages of a given type. But the messages decorated with the attribute `Routable` will only be handled if they match specific dynamic subscriptions.
 
-### Subscriptions
+## Subscriptions
 
 Use `IBus.Subscribe` to start a new dynamic subscription:
 ```csharp
@@ -9,7 +9,7 @@ bus.Subscribe(Subscription.Matching<DatabaseNodeFailureDetected>(x => x.Datacent
 ```
 Subscriptions are globally activated for the current peer. You cannot configure subscriptions per message handler.
 
-### Message declaration
+## Message declaration
 
 The message type must be declared as `[Routable]` and the members that are part of the routing key must be identified with `[RoutingPosition]`.
 
@@ -28,7 +28,7 @@ public class DatabaseNodeFailureDetected : IEvent
 }
 ```
 
-### Routing and subscription keys
+## Routing and subscription keys
 
 Under the hood a **routing key** is associated with every routable message. This is a string composed of the routing members.
 ```csharp
@@ -57,7 +57,7 @@ bus.Subscribe(Subscription.Matching<DatabaseNodeFailureDetected>(x => x.Datacent
 bus.Subscribe(Subscription.Any<DatabaseNodeFailureDetected>());
 ```
 
-### Performance implications
+## Performance implications
 
 Dynamic subscriptions are evaluated on the sender side, which means only necessary messages will be sent over the network.
 
