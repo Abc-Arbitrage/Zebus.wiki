@@ -13,7 +13,7 @@ Zebus is built to be robust, and having a SPOF as an entry point to the Bus woul
 Two storage layers are provided out of the box:
 
 #### In memory storage
-We provide a naive "In memory" implementation since first release, which doesn't allow Directories to be replicated or restarted. It should *only be used for test purposes*.
+We provide a naive "In memory" implementation since first release. It doesn't allow Directories to be replicated or restarted and **should only be used for test purposes**.
 
 #### Cassandra storage
 The implementation we use in production uses Cassandra as a backend to delegate the synchronization and distribution of the Directory, it was released in the 1.1. Using this implementation allows the Directory to be distributed to prevent it from being a Single Point of Failure.
