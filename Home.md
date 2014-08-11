@@ -23,3 +23,4 @@
 - [NUnit] (http://www.nunit.org/) zlib/libpng
 - [protobuf-net] (https://code.google.com/p/protobuf-net/) Apache 2.0 license
 - [StructureMap] (https://github.com/structuremap/structuremap) Apache 2.0 license
+- [DataStax C# Driver for Apache Cassandra] (https://github.com/datastax/csharp-driver) Apache 2.0 license
