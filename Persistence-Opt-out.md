@@ -1,4 +1,4 @@
-The Persistence system allows for a safer way of sending messages, but it comes at a cost, it impacts performance. While it will still be possible to send tens of thousands of messages per seconds, persistent messages imply sending twice as much messages on the network, which is not free.
+The Persistence system allows for a safer way of sending messages, but it comes at a cost, it impacts performance. While it will still be possible to send tens of thousands of messages per second, persistent messages imply sending twice as much messages on the network, which is not free.
 
 So when a user needs the extra performance and can afford to lose a message (which only happens in rare occasions, since we rely on TCP), it is possible to disable the Persistence system.
 
