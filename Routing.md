@@ -11,7 +11,7 @@ Subscriptions are globally activated for the current peer. You cannot configure 
 
 ## Message declaration
 
-The message type must be declared as `[Routable]` and the members that are part of the routing key must be identified with `[RoutingPosition]`.
+In order to be routed, a message type must be declared as `[Routable]` and the members that are part of the routing key must be identified with `[RoutingPosition]`.
 
 ```csharp
 [ProtoContract, Routable]
@@ -27,6 +27,12 @@ public class DatabaseNodeFailureDetected : IEvent
     public string FailureType;
 }
 ```
+
+## Handler declaration
+
+By default, handlers for routable messages are not scanned and must be registered through a call to `Subscribe()`, non-routable message handlers are scanned on startup and don't require a manual operation.
+
+This behavior can be altered through the use of the `SubscriptionModeAttribute`: if one wants to prevent a regular handler from being scanned and enabled at startup, the attribute can be used with the `SubscriptionMode.Manual` setting. Doing so will allow the user to register the handler at will, later in the application lifetime. The `SubscriptionMode.Auto` can be used to make a routed message handler behave as a regular one, listening to all messages regardless of routing keys.
 
 ## Routing and subscription keys
 
