@@ -2,7 +2,7 @@ A command is sent to a peer asking for an action to be performed. The naming con
 
 A command can be sent using the `Task<CommandResult> Send(ICommand message)` method, and only one peer can be listening to a given command (if multiple peers listen to the same command, `Send` will throw). In order to handle more complex scenarios where a command could be handled by different peers depending on its content, it is possible to use the [[Routing]] features of the Bus.
 
-# Command results
+## Command results
 
 Since only one peer is designated to handle a command, it has the ability to reply, and the command sender gets this information back in the `CommandResult`.
 
