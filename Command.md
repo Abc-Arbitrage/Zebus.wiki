@@ -15,13 +15,13 @@ The following data is supplied in `CommandResult`:
    This property will return an error message when one is available. This is primarily meant to be displayed to the user.
 
  - `object Response`  
-   A general-purpose response object for situations when the command handler *needs* to return structured data to the caller. Use this sparingly, prefer events where applicable.
+   A general-purpose response object for situations when the command handler *needs* to return structured data to the caller. **Use this sparingly, prefer events where applicable.**
 
 On the handler side, several ways are available to supply a result:
 
  - Complete successfully without exception: an implicit result with code `0`, no message and no reply will be provided.
 
- - Throw a `DomainException` from the handler: an error result will be provided. The exception's error code and message will be used.
+ - Throw a `DomainException` from the handler: an error result will be provided. The exception's error code and message will be used. This is the recommended method to return an error code / message.
 
  - Throw a different exception type: an error result with code `1` and no message will be provided (since we cannot assume the message will be user-friendly). 
 
