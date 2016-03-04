@@ -2,11 +2,11 @@
 [[Documentation]]
 
 ## Contributing
-[[Git workflow]]
+[[Git workflow|Contributing#git-workflow]]
 
-[[Code expectations]]
+[[Code expectations|Contributing#code-expectations]]
 
-[[Commit messages]]
+[[Commit messages|Contributing#commit-messages]]
 
 ## FAQ
 [[Why do I get an "Unable to register peer on directory" exception ?|Unable to register peer on directory]]
