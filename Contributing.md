@@ -26,3 +26,7 @@ We try to use the 50/72 approach for commit messages, it is described in more de
  * Leave a blank line.
  * Write a more descriptive text, wrapped to 72 chars.
  * "Fix bug" or "Some changes" are **NOT** good commit messages.
+
+#Tools
+
+We use Visual Studio 2015 and Resharper 10, and we strongly advise contributors to do so. Features like unreachable code highlighting or dangerous usages detection (like multiple enumerations for an `IEnumerable`) are already reason enough to use it, but being able to coordinate our styling/snippets among the team makes it essential.
