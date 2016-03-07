@@ -30,3 +30,7 @@ We try to use the 50/72 approach for commit messages, it is described in more de
 #Tools
 
 We use Visual Studio 2015 and Resharper 10, and we strongly advise contributors to do so. Features like unreachable code highlighting or dangerous usages detection (like multiple enumerations for an `IEnumerable`) are already reason enough to use it, but being able to coordinate our styling/snippets among the team makes it essential.
+
+If you use Resharper and want to share our coding style rules / snippets, just add the `Zebus.DotSettings` layer in the "Manage Options" dialog:
+
+![manage_options_dialog](./content/zebus_layers.png)
