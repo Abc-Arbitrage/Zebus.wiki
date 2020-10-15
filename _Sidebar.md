@@ -11,6 +11,7 @@
     - [[Opt-out|Persistence Opt-out]]
     - [[Test Setup]]
 5. [[Performance]]
+6. [[Monitoring]]
 
 ## Use cases
 1. [[Unit test your application]]
