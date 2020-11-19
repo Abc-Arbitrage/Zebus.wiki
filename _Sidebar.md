@@ -6,6 +6,7 @@
         - [[Event]]
         - [[Command]]
     - [[Routing]]
+    - [[Subscription snapshots]]
 3. [[Directory]]
 4. [[Persistence]]
     - [[Opt-out|Persistence Opt-out]]
